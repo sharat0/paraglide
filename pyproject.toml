@@ -1,0 +1,11 @@
+[project]
+name = "paraglide"
+version = "0.1.0"
+description = "Real-time, voice-controlled computer-use agent using OS accessibility APIs"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

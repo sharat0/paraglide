@@ -1,0 +1,35 @@
+# Environment & secrets
+.env
+*.env.local
+.api-key
+*.key
+*.wav
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Testing & tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+
+# Local logs & learned ASR corrections (never sent anywhere)
+logs/
+*.log
+corrections.json

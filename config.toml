@@ -1,0 +1,162 @@
+# Paraglide Configuration
+# All model IDs, endpoints, thresholds, and limits live here.
+
+[general]
+local_only = false
+enable_logging = false
+theme = "dark"
+
+[tree]
+context_element_cap = 60
+max_name_length = 40
+poor_accessibility_threshold = 5
+# Background event debounce in milliseconds
+event_debounce_ms = 50
+# Optional vision fallback plugin (OFF by default, not implemented)
+vision_fallback_enabled = false
+
+[tree.synonyms]
+wifi = ["wi-fi", "wireless", "wlan", "internet"]
+bluetooth = ["bt"]
+battery = ["power", "charging"]
+volume = ["sound", "audio", "speakers"]
+network = ["ethernet", "wifi", "wi-fi", "internet"]
+notifications = ["notification center", "action center", "alerts"]
+"airplane mode" = ["flight mode"]
+"night light" = ["blue light", "night shift"]
+"hidden icons" = ["show hidden icons", "overflow", "notification chevron"]
+
+[router]
+fuzzy_threshold = 85.0
+ambiguity_margin = 5.0
+max_ambiguity_candidates = 5
+max_slow_path_steps = 8
+allow_start_search_fallback = false
+corrections_path = "corrections.json"
+disable_system_intents = []
+
+[router.app_aliases]
+"vs code" = "Code.exe"
+"vscode" = "Code.exe"
+"visual studio code" = "Code.exe"
+"chrome" = "chrome.exe"
+"google chrome" = "chrome.exe"
+"edge" = "msedge.exe"
+"microsoft edge" = "msedge.exe"
+"firefox" = "firefox.exe"
+"notepad" = "notepad.exe"
+"explorer" = "explorer.exe"
+"file explorer" = "explorer.exe"
+"calculator" = "calc.exe"
+"calc" = "calc.exe"
+"terminal" = "WindowsTerminal.exe"
+"windows terminal" = "WindowsTerminal.exe"
+
+[router.site_aliases]
+"gmail" = "https://mail.google.com"
+"youtube" = "https://www.youtube.com"
+"github" = "https://github.com"
+"google" = "https://www.google.com"
+"reddit" = "https://www.reddit.com"
+"chatgpt" = "https://chatgpt.com"
+"calendar" = "https://calendar.google.com"
+"drive" = "https://drive.google.com"
+"docs" = "https://docs.google.com"
+
+[safety]
+kill_switch_hotkey = "<ctrl>+<shift>+<f12>"
+confirm_timeout_seconds = 15.0
+start_elevated = false
+max_actions_per_second = 5.0
+max_steps_per_command = 8
+wait_cap_seconds = 3.0
+confirm_keywords = [
+    "delete",
+    "remove",
+    "send",
+    "submit",
+    "purchase",
+    "buy",
+    "pay",
+    "confirm order",
+    "close without saving",
+    "uninstall",
+    "format",
+    "empty trash",
+]
+sensitive_title_patterns = [
+    ".env",
+    ".api-key",
+    "api key",
+    "secret",
+    "token",
+    "credential",
+    "id_rsa",
+    "private key",
+    "password",
+    "passphrase",
+    "wallet",
+    "seed phrase",
+    "2fa",
+    "recovery code",
+    "bank",
+    "payment",
+    "checkout",
+    "vault",
+]
+blocklist_apps = [
+    "1password.exe",
+    "bitwarden.exe",
+    "keepass.exe",
+    "keepassxc.exe",
+    "lastpass.exe",
+    "dashlane.exe",
+    "credwiz.exe",
+]
+blocklist_window_titles = [
+    "1Password",
+    "Bitwarden",
+    "KeePass",
+    "Windows Security",
+    "User Account Control",
+]
+
+[audio]
+stt_provider = "auto"           # "auto" (groq_whisper if GROQ_API_KEY else local), "groq_whisper", or "local"
+whisper_model = "small.en"      # "tiny.en", "base", "base.en", "small", "small.en"
+whisper_compute_type = "int8"
+whisper_beam_size = 5
+groq_stt_timeout_seconds = 3.5
+language = "en"                 # "en" or "auto"
+sample_rate = 16000
+ring_buffer_ms = 300
+vad_pause_ms = 400
+vad_pad_ms = 300
+push_to_talk_key = "ctrl_r"     # Right Ctrl (hold to talk)
+push_to_talk_hotkey = "<ctrl>+<space>"
+typed_fallback_hotkey = "<ctrl>+<shift>+<space>"
+continuous_mode = false
+speak_replies = false
+volume_step = 10
+brightness_step = 10
+
+[llm]
+provider_order = ["groq", "gemini"]
+timeout_seconds = 6.0
+temperature = 0.1
+max_output_tokens = 1024
+max_actions_per_step = 5
+
+[llm.groq]
+endpoint = "https://api.groq.com/openai/v1/chat/completions"
+model = "openai/gpt-oss-20b"
+reasoning_effort = "low"
+stt_endpoint = "https://api.groq.com/openai/v1/audio/transcriptions"
+stt_model = "whisper-large-v3-turbo"
+rpm_limit = 30
+tpm_limit = 12000
+
+[llm.gemini]
+model = "gemini-2.5-flash"
+rpm_limit = 15
+tpm_limit = 250000

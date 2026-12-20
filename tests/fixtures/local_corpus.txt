@@ -1,0 +1,278 @@
+# Brightness (absolute, relative, words, percentages, zero)
+turn brightness to 0%
+brightness zero
+brightness 0 percent
+set brightness to 0
+set the brightness to 0%
+turn brightness to 30
+set brightness to 30
+brightness 100
+brightness 50
+brightness to 50
+set brightness to fifty percent
+set brightness to forty five
+set brightness to a hundred
+max brightness
+maximum brightness
+full brightness
+brightness all the way up
+minimum brightness
+min brightness
+lowest brightness
+brightness as low as possible
+half brightness
+brightness half
+brightness up
+turn up the brightness
+turn up brightness
+make it brighter
+increase brightness
+brightness down
+turn down the brightness
+turn down brightness
+make it dimmer
+make it darker
+dim the screen
+decrease brightness
+lower the brightness a bit
+raise the brightness a little
+brightness down by 20
+brightness up by 15
+increase brightness by 10 percent
+lower brightness by 25%
+turn brightness down a lot
+please set brightness to 40
+can you turn brightness to 0%
+hey paraglide brightness 75
+
+# Volume (absolute, relative, mute/unmute, zero)
+volume to zero
+set volume to 0
+set volume to 0%
+volume 0 percent
+volume to 40
+set volume to 50
+volume 100
+max volume
+minimum volume
+min volume
+half volume
+volume up
+turn up the volume
+turn up the music
+turn up the sound
+increase volume
+louder
+volume down
+turn down the volume
+turn down the music
+turn down the sound
+decrease volume
+quieter
+volume up by 10
+volume down by 20
+lower the volume a bit
+raise the volume a lot
+mute
+mute volume
+mute audio
+unmute
+unmute volume
+please mute
+can you turn up the volume
+
+# Media
+play
+pause
+play pause
+resume
+stop
+stop music
+next song
+next track
+skip
+skip song
+previous song
+previous track
+please pause
+hey paraglide next song
+
+# Time / Date
+what time is it
+what's the time
+tell me the time
+what is the date
+what date is it
+what's today's date
+what day is it
+what month is it
+please tell me the time
+
+# Wi-Fi / Bluetooth / Airplane Mode / Settings / Battery
+is wifi on
+wifi status
+turn on wifi
+turn off wifi
+open wifi settings
+turn on bluetooth
+turn off bluetooth
+open bluetooth settings
+turn on airplane mode
+turn off airplane mode
+airplane mode
+open settings
+open display settings
+open sound settings
+battery level
+battery status
+how much battery
+
+# Window & Tab management
+minimize
+minimize window
+maximize
+maximize window
+restore
+restore window
+snap left
+snap right
+show desktop
+switch window
+new tab
+open new tab
+open a new tab
+close tab
+reopen tab
+refresh
+reload
+go back
+go forward
+
+# Editing shortcuts
+copy
+copy that
+paste
+cut
+undo
+redo
+select all
+save
+save file
+find
+backspace
+hit enter
+escape
+press tab
+
+# Scrolling & Zoom
+zoom in
+zoom out
+zoom reset
+reset zoom
+page up
+page down
+go to top
+scroll to top
+go to bottom
+scroll to bottom
+scroll up
+scroll down
+scroll down by 5
+scroll up by 3
+scroll left
+scroll right
+
+# Power
+lock screen
+lock computer
+sleep computer
+put computer to sleep
+
+# Tier 2 Fast-Path UI & App commands
+open notepad
+open calculator
+open chrome
+click Save
+press ctrl c
+press ctrl s
+press alt tab
+type hello world
+type good morning
+clear
+next line
+new line
+open a new tab on chrome
+
+# Additional natural variants (200+ total)
+make brightness 0
+make brightness 50
+make brightness 100
+put brightness to 25
+put brightness to 80
+adjust brightness to 60
+change brightness to 45
+brightness to twenty
+brightness to thirty five
+brightness to ninety
+brightness up 10 percent
+brightness down 10 percent
+dim screen
+make screen dimmer
+make screen brighter
+make volume 0
+make volume 50
+make volume 100
+put volume to 20
+adjust volume to 75
+change volume to 30
+volume to twenty
+volume to sixty percent
+volume up 10 percent
+volume down 15 percent
+volume as low as possible
+volume all the way up
+turn the volume up
+turn the volume down
+turn the brightness up
+turn the brightness down
+mute the volume
+unmute the volume
+pause music
+resume music
+play music
+next
+previous
+what time
+current time
+today's date
+current date
+check battery
+check wifi
+wifi on
+wifi off
+bluetooth settings
+display settings
+sound settings
+settings
+copy text
+paste text
+cut text
+undo that
+redo that
+save this
+find text
+select everything
+scroll down 5
+scroll up 5
+press enter
+press escape
+press backspace
+press ctrl v
+press ctrl z
+press ctrl a
+click Cancel
+open edge
+open explorer
+open vs code
+close this tab
+
